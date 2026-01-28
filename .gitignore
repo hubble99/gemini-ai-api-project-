@@ -1,0 +1,13 @@
+node_modules
+.env
+*.log
+verify_output.txt
+test_*.js
+test_*.mjs
+verify_*.js
+verify_*.mjs
+inspect_pkg.mjs
+check_models.mjs
+debug_env.mjs
+create_image.cjs
+test_image.png
